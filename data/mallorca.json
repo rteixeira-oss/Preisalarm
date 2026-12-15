@@ -43,5 +43,6 @@
 {"date": "2026-12-10", "total": 990.56, "out": 422.2, "ret": 568.36, "totalB": 568.04, "bInfo": "Vueling 17:55 hin · Vueling 07:10 zurück"},
 {"date": "2026-12-11", "total": 991.07, "out": 422.2, "ret": 568.87, "totalB": 565.79, "bInfo": "Vueling 17:55 hin · Vueling 07:10 zurück"},
 {"date": "2026-12-13", "total": 990.42, "out": 422.2, "ret": 568.22, "totalB": 564.77, "bInfo": "Vueling 17:55 hin · Vueling 07:10 zurück"},
-{"date": "2026-12-14", "total": 923.65, "out": 422.2, "ret": 501.45, "totalB": 568.04, "bInfo": "Vueling 17:55 hin · Vueling 07:10 zurück"}
+{"date": "2026-12-14", "total": 923.65, "out": 422.2, "ret": 501.45, "totalB": 568.04, "bInfo": "Vueling 17:55 hin · Vueling 07:10 zurück"},
+{"date": "2026-12-15", "total": 1043.4, "out": 449.0, "ret": 594.4, "totalB": 566.31, "bInfo": "Vueling 17:55 hin · Vueling 07:10 zurück"}
 ]
